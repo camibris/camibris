@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TAE3</title>
+
+<style>
+
+body{
+    background:#ffb5c0;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+    margin:0;
+    padding:30px;
+}
+
+h1{
+    letter-spacing:5px;
+    margin-bottom:40px;
+}
+
+/* BOTÓN VOLVER */
+.volver{
+    display:inline-block;
+    margin-bottom:30px;
+    color:#deff9a;
+    text-decoration:none;
+    border:1px solid #deff9a;
+    padding:10px 20px;
+    border-radius:5px;
+    transition:0.4s;
+}
+.volver:hover{
+    background:#deff9a;
+    color:black;
+}
+/* GALERÍA */
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* FOTOS */
+.galeria img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.5s;
+}
+
+/* EFECTO */
+.galeria img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #deff9a;
+}
+
+</style>
+</head>
+
+<body>
+<a href="zublime.html" class="back-button">← Volver al inicio</a>
+<h1>GALERÍA TAE3</h1>
+
+<div class="galeria">
+
+    <img src="foto1tae3.jpg" alt="">
+    
+    <img src="foto2tae3.jpg" alt="">
+    
+    <img src="foto3tae3.jpg" alt="">
+    
+    <img src="foto4tae3.jpg" alt="">
+    
+    <img src="foto5tae3.jpg" alt="">
+
+    <img src="foto6tae3.jpg" alt="">
+    
+    
+</div>
+
+</body>
+</html>
